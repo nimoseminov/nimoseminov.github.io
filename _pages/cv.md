@@ -71,7 +71,6 @@ Upcoming Activities
 - [Research Seminar on Algebraic Topology](https://www.math.uni-hamburg.de/forschung/bereiche/az/topologie/lehre/research-seminar.html),
   Universität Hamburg, Germany, Summer Semester 2027
   (Seminar talk; exact date to be confirmed).
-
 - [Functional Analysis, Higher Categories and Quantum Field Theory](https://www.esi.ac.at/events/e618/),
   Erwin Schrödinger International Institute for Mathematics and Physics,
   Vienna, Austria, 11–15 January 2027 (Participant).
